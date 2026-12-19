@@ -1,0 +1,98 @@
+{
+  "dataset": "PhysioNet BIDMC PPG and Respiration Dataset v1.0.0",
+  "subjects_count": 5,
+  "window_sec": 30,
+  "total_real_records": 160,
+  "sqi_median": 0.984,
+  "sqi_min": 0.177,
+  "sqi_max": 0.994,
+  "decision_counts": {
+    "PASS_NORMAL": 140,
+    "ABSTAIN_LOW_SQI": 4,
+    "PASS_CLINICAL_ALERT": 16
+  },
+  "waveform_corruption_detection": "20/20",
+  "waveform_corruption_detection_pct": 100.0,
+  "abstained_examples": [
+    {
+      "record_id": "BIDMC-01-W03-HR",
+      "value": 91.0,
+      "sqi": 0.177,
+      "decision": "ABSTAIN_LOW_SQI",
+      "reasons": [
+        "sensor_contact_lost",
+        "low_sqi_below_threshold"
+      ]
+    },
+    {
+      "record_id": "BIDMC-01-W03-SPO2",
+      "value": 97.0,
+      "sqi": 0.177,
+      "decision": "ABSTAIN_LOW_SQI",
+      "reasons": [
+        "sensor_contact_lost",
+        "low_sqi_below_threshold",
+        "low_perfusion_index"
+      ]
+    },
+    {
+      "record_id": "BIDMC-05-W04-HR",
+      "value": 97.0,
+      "sqi": 0.223,
+      "decision": "ABSTAIN_LOW_SQI",
+      "reasons": [
+        "sensor_contact_lost",
+        "low_sqi_below_threshold"
+      ]
+    },
+    {
+      "record_id": "BIDMC-05-W04-SPO2",
+      "value": 99.0,
+      "sqi": 0.223,
+      "decision": "ABSTAIN_LOW_SQI",
+      "reasons": [
+        "sensor_contact_lost",
+        "low_sqi_below_threshold",
+        "low_perfusion_index"
+      ]
+    }
+  ],
+  "clinical_alert_examples": [
+    {
+      "record_id": "BIDMC-04-W00-SPO2",
+      "value": 93.0,
+      "sqi": 0.982,
+      "decision": "PASS_CLINICAL_ALERT"
+    },
+    {
+      "record_id": "BIDMC-04-W01-SPO2",
+      "value": 93.0,
+      "sqi": 0.983,
+      "decision": "PASS_CLINICAL_ALERT"
+    },
+    {
+      "record_id": "BIDMC-04-W02-SPO2",
+      "value": 93.0,
+      "sqi": 0.98,
+      "decision": "PASS_CLINICAL_ALERT"
+    },
+    {
+      "record_id": "BIDMC-04-W03-SPO2",
+      "value": 93.0,
+      "sqi": 0.98,
+      "decision": "PASS_CLINICAL_ALERT"
+    },
+    {
+      "record_id": "BIDMC-04-W04-SPO2",
+      "value": 93.0,
+      "sqi": 0.98,
+      "decision": "PASS_CLINICAL_ALERT"
+    },
+    {
+      "record_id": "BIDMC-04-W05-SPO2",
+      "value": 93.0,
+      "sqi": 0.979,
+      "decision": "PASS_CLINICAL_ALERT"
+    }
+  ]
+}

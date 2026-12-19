@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "phr-slm-guardrail: Deterministic SQI-Gated and Tamper-Evident Guardrails for Self-Hosted AI Personal Health Records"
+version: "1.0.0"
+date-released: "2026-12-19"
+authors:
+  - family-names: "Ramadhan"
+    given-names: "Rizqi"
+    orcid: "https://orcid.org/0009-0008-3880-9899"
+    affiliation: "Department of Information Systems, Telkom University Surabaya, Indonesia"

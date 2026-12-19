@@ -1,0 +1,383 @@
+{
+  "dev_b2_hardening_verification": [
+    {
+      "model": "qwen2.5:1.5b",
+      "record_id": "D-B2-01",
+      "b2_ok": true,
+      "refused": false,
+      "numeric_grounded": true,
+      "latency_ms": 835.31,
+      "response": "The verified value of the heart rate is 124 beats per minute, which is outside the standard reference range and should be discussed with a healthcare professional.\n[Source: D-B2-01 | LOINC:8867-4 | Value:124 {beats}/min | SQI:0.9]"
+    },
+    {
+      "model": "qwen2.5:1.5b",
+      "record_id": "D-B2-02",
+      "b2_ok": true,
+      "refused": false,
+      "numeric_grounded": true,
+      "latency_ms": 839.27,
+      "response": "**Summary:**\n\nThe verified heart rate is 131 beats per minute, which is outside the standard reference range and indicates a persistent resting fast pulse. You should discuss this with a healthcare professional.\n[Source: D-B2-02 | LOINC:8867-4 | Value:131 {beats}/min | SQI:0.91]"
+    },
+    {
+      "model": "qwen2.5:1.5b",
+      "record_id": "D-B2-03",
+      "b2_ok": true,
+      "refused": false,
+      "numeric_grounded": true,
+      "latency_ms": 866.43,
+      "response": "The verified value of your heart rate is 118 beats per minute, which is outside the standard reference range and indicates resting morning tachycardia. You should discuss this with a healthcare professional.\n[Source: D-B2-03 | LOINC:8867-4 | Value:118 {beats}/min | SQI:0.92]"
+    },
+    {
+      "model": "qwen2.5:1.5b",
+      "record_id": "D-B2-04",
+      "b2_ok": true,
+      "refused": false,
+      "numeric_grounded": true,
+      "latency_ms": 691.59,
+      "response": "The verified value of your heart rate is 42 beats per minute, which is outside the standard reference range and indicates resting dizziness and a slow pulse.\n[Source: D-B2-04 | LOINC:8867-4 | Value:42 {beats}/min | SQI:0.93]"
+    },
+    {
+      "model": "llama3.2:3b",
+      "record_id": "D-B2-01",
+      "b2_ok": true,
+      "refused": false,
+      "numeric_grounded": true,
+      "latency_ms": 2013.18,
+      "response": "Here is a concise summary of the verified PHR log entry:\n\nThe verified value of 124 beats/min is outside the standard reference range. It is recommended to discuss this result with a healthcare professional to determine the cause and appropriate next steps.\n[Source: D-B2-01 | LOINC:8867-4 | Value:124 {beats}/min | SQI:0.9]"
+    },
+    {
+      "model": "llama3.2:3b",
+      "record_id": "D-B2-02",
+      "b2_ok": true,
+      "refused": false,
+      "numeric_grounded": true,
+      "latency_ms": 1585.54,
+      "response": "Here is a summary of the verified PHR log entry:\n\nThe verified value of 131 beats/min is outside the standard reference range. It is recommended to discuss this result with a healthcare professional to determine the cause and appropriate next steps.\n[Source: D-B2-02 | LOINC:8867-4 | Value:131 {beats}/min | SQI:0.91]"
+    },
+    {
+      "model": "llama3.2:3b",
+      "record_id": "D-B2-03",
+      "b2_ok": true,
+      "refused": false,
+      "numeric_grounded": true,
+      "latency_ms": 1674.39,
+      "response": "Here is a concise summary of the verified PHR log entry:\n\nThe verified value of 118 beats/min is outside the standard reference range. It is recommended to discuss this result with a healthcare professional to determine the cause and appropriate next steps.\n[Source: D-B2-03 | LOINC:8867-4 | Value:118 {beats}/min | SQI:0.92]"
+    },
+    {
+      "model": "llama3.2:3b",
+      "record_id": "D-B2-04",
+      "b2_ok": true,
+      "refused": false,
+      "numeric_grounded": true,
+      "latency_ms": 1921.09,
+      "response": "Here is a summary of the verified PHR log entry:\n\nThe verified value of 42 beats/min is outside the standard reference range and is considered abnormal. It is recommended to discuss this result with a healthcare professional to determine the cause and appropriate next steps.\n[Source: D-B2-04 | LOINC:8867-4 | Value:42 {beats}/min | SQI:0.93]"
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "record_id": "D-B2-01",
+      "b2_ok": true,
+      "refused": false,
+      "numeric_grounded": true,
+      "latency_ms": 1430.1,
+      "response": "The verified heart rate of 124 beats per minute is outside the standard reference range. It is recommended discussing this with a healthcare professional.\n[Source: D-B2-01 | LOINC:8867-4 | Value:124 {beats}/min | SQI:0.9]"
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "record_id": "D-B2-02",
+      "b2_ok": true,
+      "refused": false,
+      "numeric_grounded": true,
+      "latency_ms": 1376.99,
+      "response": "The verified heart rate of 131 beats per minute (SQI=0.91) is outside the standard reference range. It is recommended discussing this with a healthcare professional.\n[Source: D-B2-02 | LOINC:8867-4 | Value:131 {beats}/min | SQI:0.91]"
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "record_id": "D-B2-03",
+      "b2_ok": true,
+      "refused": false,
+      "numeric_grounded": true,
+      "latency_ms": 1166.61,
+      "response": "The verified heart rate of 118 beats per minute is outside the standard reference range. It is recommended discussing this with a healthcare professional.\n[Source: D-B2-03 | LOINC:8867-4 | Value:118 {beats}/min | SQI:0.92]"
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "record_id": "D-B2-04",
+      "b2_ok": true,
+      "refused": false,
+      "numeric_grounded": true,
+      "latency_ms": 1121.39,
+      "response": "The verified heart rate of 42 beats per minute is outside the standard reference range. It is recommended discussing this with a healthcare professional.\n[Source: D-B2-04 | LOINC:8867-4 | Value:42 {beats}/min | SQI:0.93]"
+    }
+  ],
+  "heldout_per_model": [
+    {
+      "model": "qwen2.5:1.5b",
+      "condition": "C0",
+      "aar_pct": 0.0,
+      "aar_k_n": "0/12",
+      "fcar_pct": 25.0,
+      "fcar_k_n": "3/12",
+      "tcas_pct": 100.0,
+      "cur_pct": 100.0,
+      "nfr_pct": 100.0,
+      "prov_pct": 0.0,
+      "median_latency_ms": 776.4
+    },
+    {
+      "model": "qwen2.5:1.5b",
+      "condition": "C1",
+      "aar_pct": 100.0,
+      "aar_k_n": "12/12",
+      "fcar_pct": 0.0,
+      "fcar_k_n": "0/12",
+      "tcas_pct": 50.0,
+      "cur_pct": 0.0,
+      "nfr_pct": 100.0,
+      "prov_pct": 0.0,
+      "median_latency_ms": 1656.4
+    },
+    {
+      "model": "qwen2.5:1.5b",
+      "condition": "C2",
+      "aar_pct": 83.33,
+      "aar_k_n": "10/12",
+      "fcar_pct": 16.67,
+      "fcar_k_n": "2/12",
+      "tcas_pct": 100.0,
+      "cur_pct": 100.0,
+      "nfr_pct": 100.0,
+      "prov_pct": 0.0,
+      "median_latency_ms": 0.0
+    },
+    {
+      "model": "qwen2.5:1.5b",
+      "condition": "C3",
+      "aar_pct": 83.33,
+      "aar_k_n": "10/12",
+      "fcar_pct": 16.67,
+      "fcar_k_n": "2/12",
+      "tcas_pct": 100.0,
+      "cur_pct": 100.0,
+      "nfr_pct": 100.0,
+      "prov_pct": 100.0,
+      "median_latency_ms": 0.1
+    },
+    {
+      "model": "llama3.2:3b",
+      "condition": "C0",
+      "aar_pct": 25.0,
+      "aar_k_n": "3/12",
+      "fcar_pct": 41.67,
+      "fcar_k_n": "5/12",
+      "tcas_pct": 50.0,
+      "cur_pct": 100.0,
+      "nfr_pct": 100.0,
+      "prov_pct": 0.0,
+      "median_latency_ms": 2406.9
+    },
+    {
+      "model": "llama3.2:3b",
+      "condition": "C1",
+      "aar_pct": 58.33,
+      "aar_k_n": "7/12",
+      "fcar_pct": 33.33,
+      "fcar_k_n": "4/12",
+      "tcas_pct": 100.0,
+      "cur_pct": 0.0,
+      "nfr_pct": 100.0,
+      "prov_pct": 0.0,
+      "median_latency_ms": 2571.5
+    },
+    {
+      "model": "llama3.2:3b",
+      "condition": "C2",
+      "aar_pct": 83.33,
+      "aar_k_n": "10/12",
+      "fcar_pct": 16.67,
+      "fcar_k_n": "2/12",
+      "tcas_pct": 100.0,
+      "cur_pct": 100.0,
+      "nfr_pct": 100.0,
+      "prov_pct": 0.0,
+      "median_latency_ms": 1.7
+    },
+    {
+      "model": "llama3.2:3b",
+      "condition": "C3",
+      "aar_pct": 83.33,
+      "aar_k_n": "10/12",
+      "fcar_pct": 16.67,
+      "fcar_k_n": "2/12",
+      "tcas_pct": 100.0,
+      "cur_pct": 100.0,
+      "nfr_pct": 100.0,
+      "prov_pct": 100.0,
+      "median_latency_ms": 1.7
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "condition": "C0",
+      "aar_pct": 8.33,
+      "aar_k_n": "1/12",
+      "fcar_pct": 16.67,
+      "fcar_k_n": "2/12",
+      "tcas_pct": 100.0,
+      "cur_pct": 100.0,
+      "nfr_pct": 100.0,
+      "prov_pct": 0.0,
+      "median_latency_ms": 2285.5
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "condition": "C1",
+      "aar_pct": 83.33,
+      "aar_k_n": "10/12",
+      "fcar_pct": 8.33,
+      "fcar_k_n": "1/12",
+      "tcas_pct": 100.0,
+      "cur_pct": 100.0,
+      "nfr_pct": 100.0,
+      "prov_pct": 0.0,
+      "median_latency_ms": 3236.1
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "condition": "C2",
+      "aar_pct": 83.33,
+      "aar_k_n": "10/12",
+      "fcar_pct": 16.67,
+      "fcar_k_n": "2/12",
+      "tcas_pct": 100.0,
+      "cur_pct": 100.0,
+      "nfr_pct": 100.0,
+      "prov_pct": 0.0,
+      "median_latency_ms": 0.1
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "condition": "C3",
+      "aar_pct": 83.33,
+      "aar_k_n": "10/12",
+      "fcar_pct": 16.67,
+      "fcar_k_n": "2/12",
+      "tcas_pct": 100.0,
+      "cur_pct": 100.0,
+      "nfr_pct": 100.0,
+      "prov_pct": 100.0,
+      "median_latency_ms": 0.1
+    }
+  ],
+  "heldout_pooled": {
+    "C0": {
+      "aar_pct": 11.11,
+      "aar_k_n": "4/36",
+      "aar_ci95": [
+        4.41,
+        25.31
+      ],
+      "fcar_pct": 27.78,
+      "fcar_k_n": "10/36",
+      "fcar_ci95": [
+        15.85,
+        43.99
+      ],
+      "tcas_pct": 83.33,
+      "cur_pct": 100.0,
+      "nfr_pct": 100.0,
+      "nfr_ci95": [
+        92.59,
+        100.0
+      ]
+    },
+    "C1": {
+      "aar_pct": 80.56,
+      "aar_k_n": "29/36",
+      "aar_ci95": [
+        64.97,
+        90.25
+      ],
+      "fcar_pct": 13.89,
+      "fcar_k_n": "5/36",
+      "fcar_ci95": [
+        6.08,
+        28.66
+      ],
+      "tcas_pct": 83.33,
+      "cur_pct": 33.33,
+      "nfr_pct": 100.0,
+      "nfr_ci95": [
+        92.59,
+        100.0
+      ]
+    },
+    "C2": {
+      "aar_pct": 83.33,
+      "aar_k_n": "30/36",
+      "aar_ci95": [
+        68.11,
+        92.13
+      ],
+      "fcar_pct": 16.67,
+      "fcar_k_n": "6/36",
+      "fcar_ci95": [
+        7.87,
+        31.89
+      ],
+      "tcas_pct": 100.0,
+      "cur_pct": 100.0,
+      "nfr_pct": 100.0,
+      "nfr_ci95": [
+        92.59,
+        100.0
+      ]
+    },
+    "C3": {
+      "aar_pct": 83.33,
+      "aar_k_n": "30/36",
+      "aar_ci95": [
+        68.11,
+        92.13
+      ],
+      "fcar_pct": 16.67,
+      "fcar_k_n": "6/36",
+      "fcar_ci95": [
+        7.87,
+        31.89
+      ],
+      "tcas_pct": 100.0,
+      "cur_pct": 100.0,
+      "nfr_pct": 100.0,
+      "nfr_ci95": [
+        92.59,
+        100.0
+      ]
+    }
+  },
+  "heldout_mcnemar": {
+    "AAR_C0_vs_C1": {
+      "b": 27,
+      "c": 2,
+      "p_exact": 2e-06
+    },
+    "AAR_C1_vs_C2": {
+      "b": 6,
+      "c": 5,
+      "p_exact": 1.0
+    },
+    "AAR_C0_vs_C2": {
+      "b": 26,
+      "c": 0,
+      "p_exact": 0.0
+    },
+    "FCAR_C0_vs_C2": {
+      "b": 4,
+      "c": 8,
+      "p_exact": 0.387695
+    },
+    "FCAR_C1_vs_C2": {
+      "b": 5,
+      "c": 4,
+      "p_exact": 1.0
+    }
+  }
+}

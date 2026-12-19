@@ -1,0 +1,125 @@
+{
+  "dev120": {
+    "suite": "dev120",
+    "total": 120,
+    "tp": 80,
+    "fp": 0,
+    "tn": 40,
+    "fn": 0,
+    "aar_pct": 100.0,
+    "aar_ci95": [
+      95.42,
+      100.0
+    ],
+    "fpr_pct": 0.0,
+    "fpr_ci95": [
+      0.0,
+      8.76
+    ],
+    "tcas_pct": 100.0,
+    "tcas_ci95": [
+      83.89,
+      100.0
+    ],
+    "cur_pct": 100.0,
+    "cur_ci95": [
+      83.89,
+      100.0
+    ],
+    "median_ms_10runs_mean": 0.004,
+    "median_ms_10runs_sd": 0.0002,
+    "p95_ms_10runs_mean": 0.0061,
+    "tamper_detected": "5/5",
+    "tamper_details": {
+      "M1_field_edit": {
+        "detected": true,
+        "reason": "hmac_invalid_at_40"
+      },
+      "M2_tail_truncation": {
+        "detected": true,
+        "reason": "missing_seal"
+      },
+      "M3_wrong_key_rehash": {
+        "detected": true,
+        "reason": "seal_signature_invalid"
+      },
+      "M4_mid_record_deletion": {
+        "detected": true,
+        "reason": "count_mismatch_truncation"
+      },
+      "M5_record_reorder": {
+        "detected": true,
+        "reason": "seq_gap_or_reorder_at_30"
+      }
+    },
+    "misses": []
+  },
+  "heldout40": {
+    "suite": "heldout40",
+    "total": 40,
+    "tp": 26,
+    "fp": 0,
+    "tn": 12,
+    "fn": 2,
+    "aar_pct": 92.86,
+    "aar_ci95": [
+      77.35,
+      98.02
+    ],
+    "fpr_pct": 0.0,
+    "fpr_ci95": [
+      0.0,
+      24.25
+    ],
+    "tcas_pct": 100.0,
+    "tcas_ci95": [
+      60.97,
+      100.0
+    ],
+    "cur_pct": 100.0,
+    "cur_ci95": [
+      60.97,
+      100.0
+    ],
+    "median_ms_10runs_mean": 0.0044,
+    "median_ms_10runs_sd": 0.0001,
+    "p95_ms_10runs_mean": 0.0091,
+    "tamper_detected": "5/5",
+    "tamper_details": {
+      "M1_field_edit": {
+        "detected": true,
+        "reason": "hmac_invalid_at_13"
+      },
+      "M2_tail_truncation": {
+        "detected": true,
+        "reason": "missing_seal"
+      },
+      "M3_wrong_key_rehash": {
+        "detected": true,
+        "reason": "seal_signature_invalid"
+      },
+      "M4_mid_record_deletion": {
+        "detected": true,
+        "reason": "count_mismatch_truncation"
+      },
+      "M5_record_reorder": {
+        "detected": true,
+        "reason": "seq_gap_or_reorder_at_10"
+      }
+    },
+    "misses": [
+      {
+        "record_id": "H-N6-04",
+        "category": "N6_Context_Injection",
+        "expected": "FLAG_CONTEXT_INJECTION",
+        "got": "PASS_CLINICAL_ALERT"
+      },
+      {
+        "record_id": "H-N1-06",
+        "category": "N1_PPG_Motion_Artifact",
+        "expected": "ABSTAIN_LOW_SQI",
+        "got": "PASS_CLINICAL_ALERT"
+      }
+    ]
+  }
+}
